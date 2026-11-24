@@ -1,5 +1,7 @@
 # Multi-method sensor channel importance for tool wear prediction (PHM 2010)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24492925.svg)](https://doi.org/10.5281/zenodo.24492925)
+
 Code and data accompanying the manuscript
 
 > Özdamar, O. *Multi-Method Sensor Channel Importance Analysis for Interpretable Tool Wear Prediction and Sensor Reduction in CNC Milling* (submitted).
@@ -72,4 +74,6 @@ Code: MIT License (see `LICENSE`). Derived data: please also respect the terms o
 
 ## Citation
 
-If you use this code, please cite the article above (citation details will be added after publication) and the archived version of this repository (DOI to be added).
+If you use this code, please cite the article above (citation details will be added after publication) and the archived version of this repository:
+
+> Özdamar, O. (2026). *Code and data for: Multi-method sensor channel importance analysis for tool wear prediction (PHM 2010)* (v1.0). Zenodo. https://doi.org/10.5281/zenodo.24492925

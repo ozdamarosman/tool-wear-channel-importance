@@ -7,7 +7,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent / "src"
 sys.path.insert(0, str(SRC))
 
-for step in ["s1_loto_importance", "s2_baselines", "s3_timing", "s4_figures"]:
+for step in ["s1_loto_importance", "s2_baselines", "s3_timing", "s4_figures", "s5_bootstrap", "s6_label_budget"]:
     t0 = time.time()
     print(f"\n######## {step} ########", flush=True)
     runpy.run_path(str(SRC / f"{step}.py"), run_name="__main__")

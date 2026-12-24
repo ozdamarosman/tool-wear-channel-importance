@@ -17,6 +17,7 @@ src/s3_timing.py                 computation time of the four importance methods
 src/s4_figures.py                manuscript figures (PNG, TIFF 600 dpi, PDF)
 src/s5_bootstrap.py              moving-block bootstrap CIs of the model comparisons
 src/s6_label_budget.py           few-shot (every 20th pass) and nested feature-selection sensitivity
+src/s7_protocol_comparison.py    same GBR under LOTO vs random 5-fold splits (Table 6), tool-wise normalization
 run_all.py                       runs all steps in order
 results/                         output tables (CSV), created by the scripts
 figures/                         output figures, created by the scripts
@@ -47,7 +48,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-The full run takes about 15-20 minutes on a laptop CPU. Individual steps can be run with, for example, `python src/s1_loto_importance.py` (step 1 must run before the others).
+The full run takes about 20-25 minutes on a laptop CPU. Individual steps can be run with, for example, `python src/s1_loto_importance.py` (step 1 must run before the others).
 
 ## Outputs and manuscript items
 
